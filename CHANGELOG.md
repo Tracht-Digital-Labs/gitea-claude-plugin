@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.4](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/compare/v0.6.3...v0.6.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#56](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/issues/56)) ([92fc829](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/commit/92fc8296c855f6220b7c834fd919494ae8f00afe))
+* **deps:** bump hono from 4.13.18 to 4.13.28 ([#64](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/issues/64)) ([fe9b1b4](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/commit/fe9b1b4a8d0b0a49289c75a6b0b6ef221478f649))
+* **deps:** bump undici from 8.12.4 to 8.13.1 in the runtime group ([#51](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/issues/51)) ([8c0997e](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/commit/8c0997efe1c0e16b4d208d9a0f0c7caa35f1c1ed))
+
 ## [0.6.3](https://github.com/Tracht-Digital-Labs/gitea-claude-plugin/compare/v0.6.2...v0.6.3) (2026-11-19)
 
 
